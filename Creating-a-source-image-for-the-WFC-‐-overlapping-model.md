@@ -59,8 +59,7 @@ Piskel is designed to created sprite animations. Since we only want one image, w
 
 9. Once you have your source image, you can look at it [here](https://editor.p5js.org/kfahn/sketches/WGFa2gZKD).
 
-![img-303](https://github.com/user-attachments/assets/03ca5361-f550-41b6-a1e5-105c58a16c51)
-
+![img-307](https://github.com/user-attachments/assets/8de86862-53b7-4b62-b9ac-d6e3d194a62c)
 
 10. Now it is time to try your image in the WFC - overlapping model!
 
