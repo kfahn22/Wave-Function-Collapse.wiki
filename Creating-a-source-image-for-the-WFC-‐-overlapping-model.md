@@ -16,7 +16,7 @@ We will leave grid size at 16 x 16 pixels, but you can adjust by clicking on RES
 
 3. Grid spacing
 
-You can alter the grid spacing for the editor.  I have chosen 4px grid spacing to make the workspace easier to visualize.  Note that I will be downsizing the grid when I save the image.
+You can alter the grid spacing for the editor.  I have chosen 4px grid spacing to make the workspace easier to visualize.  Note that we will need to edit the export resolution when I saving the image.
 
 ![grid-spacing](https://github.com/user-attachments/assets/a41a6812-3595-45b8-9672-17c17e5e4716)
 
@@ -49,16 +49,18 @@ Once you are happy with your source image, you can save it by clicking on the ex
 
 8. Edit the export resolution
 
-If the grid size was 4 pixels (which is think is the default), you need to specify 4x4 resolution to export the source image.
+If the grid size was 4 pixels, you need to specify 4x4 resolution to export the source image.
 
 ![resolution](https://github.com/user-attachments/assets/06e5f7ac-4a21-460a-9fe7-3fc88c845b37)
-
 
 Piskel is designed to created sprite animations. Since we only want one image, we will click on the option to save a single frame.
 
 ![download](https://github.com/user-attachments/assets/f80099f5-ea2b-44b3-b112-2784c6478d6f)
 
 9. Once you have your source image, you can look at it [here](https://editor.p5js.org/kfahn/sketches/WGFa2gZKD).
+
+
+![img-302](https://github.com/user-attachments/assets/db19aa8f-e79d-4238-b543-313339fd6806)
 
 
 
