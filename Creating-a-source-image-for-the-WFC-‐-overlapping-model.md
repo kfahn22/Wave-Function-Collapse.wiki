@@ -56,7 +56,7 @@ Once you have your source image, you can look at it [here](https://editor.p5js.o
 
 ![look-at-tlle](https://github.com/user-attachments/assets/34e7a4e2-1f14-4b6f-9c9d-19873ab0b357)
 
-## Use your image in the WFC - overlapping
+## Use your image in the WFC - overlapping model
 
 Now it is time to try your image in the WFC - overlapping model! Here is the result of the source image I created:
 
