@@ -22,10 +22,45 @@ You can alter the grid spacing for the editor.  I have chosen 4px grid spacing t
 
 4. Pen size
 
-5. Select color
+5. Palette selection
 
-The editor comes with preselected colors, but these can be edited. Click on a color tile to choose it. The chosen tile will have a yellow triangle at the bottom left corner.
+You can edit the color palette by clicking on the pen icon.
+![manage_palette](https://github.com/user-attachments/assets/8788e39e-498f-42e4-8029-f336b243a81f)
 
-![colors](https://github.com/user-attachments/assets/001ebfe1-c6e0-418f-87d5-a4cc7405607b)
+After choosing a new color to add to the palette, click save.
+
+![palette](https://github.com/user-attachments/assets/73731ab9-de0d-44e8-b073-588e9dee3575)
+
+6. Choosing colors
+
+Click on a color to choose it. Notice that the chosen color (tangerine) has a yellow triangle in the bottom left corner. Add a color to the grid by clicking on an individual square in the grid. You can also add color to more than one square at a time by dragging your mouse. 
+ 
+
+![choose-color](https://github.com/user-attachments/assets/b484ba87-15a8-4752-95d3-65f8d723630c)
+
+You can fill the entire grid with a single color by clicking on the pitcher icon.
+
+![fill](https://github.com/user-attachments/assets/8f35e30c-a4dd-4313-8fb0-f35c35885cb0)
+
+7. Saving the source image
+
+Once you are happy with your source image, you can save it by clicking on the export button. 
+![export](https://github.com/user-attachments/assets/9769b457-f01c-408d-be96-2a4098a85416)
+
+8. Edit the export resolution
+
+If the grid size was 4 pixels (which is think is the default), you need to specify 4x4 resolution to export the source image.
+
+![resolution](https://github.com/user-attachments/assets/06e5f7ac-4a21-460a-9fe7-3fc88c845b37)
+
+
+Piskel is designed to created sprite animations. Since we only want one image, we will click on the option to save a single frame.
+
+![download](https://github.com/user-attachments/assets/f80099f5-ea2b-44b3-b112-2784c6478d6f)
+
+9. Once you have your source image, you can look at it [here](https://editor.p5js.org/kfahn/sketches/WGFa2gZKD).
+
+
+
 
 
