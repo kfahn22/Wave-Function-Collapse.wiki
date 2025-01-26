@@ -42,7 +42,7 @@ You can also fill the entire grid with a single color by clicking on the pitcher
 
 ## Saving the source image
 
-Once you are happy with your source image, you can save it by clicking on the export button.
+Once you are happy with your source image, you can save it by clicking on the export button. (I have just altered the colors of the city.png for illustrative purposes.)
 
 ![export](https://github.com/user-attachments/assets/3bec4fe6-5ddb-45b6-bc56-4b48df7437fd)
 
