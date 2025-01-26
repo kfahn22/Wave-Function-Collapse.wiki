@@ -10,20 +10,20 @@ We will be using [Piskel](https://www.piskelapp.com/p/create/sprite) to create o
 
 ## Grid size
 
-We will leave the grid size at 16 x 16 pixels, but you can adjust by clicking on RESIZE.
+We will set the grid size at 8 x 8 pixels. You can adjust by clicking on RESIZE.
 
-![resize](https://github.com/user-attachments/assets/5a5936f3-170a-42ef-a7ed-a5b07ed3f668)
+![resize](https://github.com/user-attachments/assets/ca0f53d4-d05f-438c-8398-852caf6186aa)
 
-## Grid spacing
+## Grid Spacing
 
-You can alter the grid spacing for the editor.  I have chosen 4px grid spacing to make the workspace easier to visualize.  Note that we will need to edit the export resolution when I saving the image.
+We will set the grid size to 1 pixel.
 
-![grid-spacing](https://github.com/user-attachments/assets/a41a6812-3595-45b8-9672-17c17e5e4716)
-
+![grid](https://github.com/user-attachments/assets/6add18bc-e87a-4c2d-9683-f0321dbeb7e9)
 
 ## Palette selection
 
 You can edit the color palette by clicking on the pen icon.
+
 ![manage_palette](https://github.com/user-attachments/assets/8788e39e-498f-42e4-8029-f336b243a81f)
 
 After choosing a new color to add to the palette, click save.
@@ -42,27 +42,25 @@ You can also fill the entire grid with a single color by clicking on the pitcher
 
 ## Saving the source image
 
-Once you are happy with your source image, you can save it by clicking on the export button. Piskel is designed to created sprite animations. Since we only want one image, we will click on the option to save a single frame.
+Once you are happy with your source image, you can save it by clicking on the export button.
 
-![export](https://github.com/user-attachments/assets/9769b457-f01c-408d-be96-2a4098a85416)
+![export](https://github.com/user-attachments/assets/3bec4fe6-5ddb-45b6-bc56-4b48df7437fd)
 
-## Edit the export resolution, if necessary
+ Piskel is designed to created sprite animations. Since we only want one image, we will click on the option to save a single frame.
 
-If the grid size was 4 pixels, you need to specify 4x4 resolution to export the source image. 
-
-![resolution](https://github.com/user-attachments/assets/06e5f7ac-4a21-460a-9fe7-3fc88c845b37)
+![save](https://github.com/user-attachments/assets/014de9eb-81fe-44d0-a11d-520317001178)
 
 ## Looking at your source image in p5.js
 
 Once you have your source image, you can look at it [here](https://editor.p5js.org/kfahn/sketches/WGFa2gZKD).
 
-![img-307](https://github.com/user-attachments/assets/8de86862-53b7-4b62-b9ac-d6e3d194a62c)
+![look-at-tlle](https://github.com/user-attachments/assets/34e7a4e2-1f14-4b6f-9c9d-19873ab0b357)
 
 ## Use your image in the WFC - overlapping
 
 Now it is time to try your image in the WFC - overlapping model! Here is the result of the source image I created:
 
-![img-304](https://github.com/user-attachments/assets/08d29345-55c6-4600-b4ab-1637e611e91e)
+![rendered](https://github.com/user-attachments/assets/fedc1672-7541-46b5-85cf-4be8f30c37ff)
 
 
 
