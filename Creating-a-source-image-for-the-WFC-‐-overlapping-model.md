@@ -1,6 +1,6 @@
-Welcome to the Wave-Function-Collapse wiki!
 
-Creating a source image to use in the Wave Function Collapse - Overlapping model.
+
+# Creating a source image to use in the Wave Function Collapse - Overlapping model.
 
 We will be using [Piskel](https://www.piskelapp.com/p/create/sprite) to create our source image. Piskel is a free application that you can use in the browser. It is available on Google but not Safari.
 
