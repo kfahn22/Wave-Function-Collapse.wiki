@@ -10,7 +10,7 @@ We will be using [Piskel](https://www.piskelapp.com/p/create/sprite) to create o
 
 ## Grid size
 
-We will leave grid size at 16 x 16 pixels, but you can adjust by clicking on RESIZE
+We will leave the grid size at 16 x 16 pixels, but you can adjust by clicking on RESIZE.
 
 ![resize](https://github.com/user-attachments/assets/5a5936f3-170a-42ef-a7ed-a5b07ed3f668)
 
@@ -32,11 +32,11 @@ After choosing a new color to add to the palette, click save.
 
 ## Choosing colors
 
-Click on a color to choose it. Notice that the chosen color (tangerine) has a yellow triangle in the bottom left corner. Add a color to the grid by clicking on an individual square in the grid. You can also add color to more than one square at a time by dragging your mouse. It is probably best to stick to 2 - 3 colors when designing your image, as source images with a lot of colors are more likely to lead to conflicts in the overlapping model.
+Click on a color to choose it. Notice that the chosen color (tangerine) has a yellow triangle in the bottom left corner. Add the color to the grid by clicking on an individual square in the grid. You can also add the color to more than one square at a time by dragging your mouse. It is probably best to stick to 2 - 3 colors when designing your image, as source images with many different colors are more likely to lead to conflicts in the overlapping model.
  
 ![choose-color](https://github.com/user-attachments/assets/b484ba87-15a8-4752-95d3-65f8d723630c)
 
-You can fill the entire grid with a single color by clicking on the pitcher icon.
+You can also fill the entire grid with a single color by clicking on the pitcher icon.
 
 ![fill](https://github.com/user-attachments/assets/8f35e30c-a4dd-4313-8fb0-f35c35885cb0)
 
@@ -48,11 +48,11 @@ Once you are happy with your source image, you can save it by clicking on the ex
 
 ## Edit the export resolution, if necessary
 
-If the grid size was 4 pixels, you need to specify 4x4 resolution to export the source image.
+If the grid size was 4 pixels, you need to specify 4x4 resolution to export the source image. 
 
 ![resolution](https://github.com/user-attachments/assets/06e5f7ac-4a21-460a-9fe7-3fc88c845b37)
 
-## Looking at your image in p5.js
+## Looking at your source image in p5.js
 
 Once you have your source image, you can look at it [here](https://editor.p5js.org/kfahn/sketches/WGFa2gZKD).
 
