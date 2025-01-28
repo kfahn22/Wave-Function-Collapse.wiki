@@ -52,11 +52,11 @@ Once you are happy with your source image, you can save it by clicking on the ex
 
 ## Looking at your source image in p5.js
 
-Once you have your source image, you can look at it [here](https://editor.p5js.org/kfahn/sketches/WGFa2gZKD).
+Once you have your source image, you can look at it and the extracted tiles [here](https://editor.p5js.org/codingtrain/sketches/_7Pa8986g).
 
 ![look-at-tlle](https://github.com/user-attachments/assets/34e7a4e2-1f14-4b6f-9c9d-19873ab0b357)
 
-## Use your image in the WFC - overlapping model
+## Use your image in the [WFC - Overlapping model](https://editor.p5js.org/codingtrain/sketches/z_N2TVjRH)
 
 Now it is time to try your image in the WFC - overlapping model! Here is the result of the source image I created:
 
